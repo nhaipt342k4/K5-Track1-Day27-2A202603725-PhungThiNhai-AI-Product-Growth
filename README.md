@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Kích hoạt 7 ngày · hiện 34% làm xong biên bản ngay ngày đầu (4.080 ÷ 12.000) · XÁM vì chưa có mốc, sẽ chốt ngày 28/12/2026.
+- Luật chạy đầu tiên: Luật 1 (L1), chạy khi có mốc ngày 28/12/2026 và L1 thấp hơn mốc 5 điểm phần trăm 2 tuần liên tiếp; Khối 2 cho thấy đợt 3 sau chiến dịch quảng cáo lớn chỉ còn 20% ở tuần 4, so với 37% và 34% của hai đợt trước. Hôm nay chưa luật nào đủ điều kiện chạy.
+- Tôi sẽ KHÔNG: tăng quảng cáo để kéo thêm người cài mới khi người cài mới chưa ghi được biên bản nào.
