@@ -99,7 +99,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 - Họ và tên: <!-- Điền -->
 - Mã học viên: <!-- Điền -->
 - Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
 |---|---|
